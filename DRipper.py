@@ -77,7 +77,7 @@ def get_parameters():
     parser = argparse.ArgumentParser(description="DDoS Ripper tool written in python.")
     parser.add_argument("host", type=str, help="Target hostname/IP.")
     parser.add_argument("-p", "--port", type=int, default=80, help="Target port.")
-    parser.add_argument("-t", "--thr", type=int, default=100, help="Target threads.")
+    parser.add_argument("-t", "--thr", type=int, default=135, help="Target threads.")
 
     args = parser.parse_args()
 
