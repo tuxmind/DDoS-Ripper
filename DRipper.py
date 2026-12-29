@@ -1,15 +1,14 @@
 import argparse,socket,urllib.request,threading,time,random
 from queue import Queue
-from colorama import Fore,init
 
 print(" ____  ____       ____    ____  _                       \n|  _ \\|  _ \\  ___/ ___|  |  _ \\(_)_ __  _ __   ___ _ __ \n| | | | | | |/ _ \\___ \\  | |_) | | '_ \\| '_ \\ / _ \\ '__|\n| |_| | |_| | (_) |__) | |  _ <| | |_) | |_) |  __/ |   \n|____/|____/ \\___/____/  |_| \\_\\_| .__/| .__/ \\___|_|   \n                                 |_|   |_|              \n")
 
-init()
-RESET = Fore.RESET
-GREEN = Fore.GREEN
-RED = Fore.RED
-MAGENTA = Fore.MAGENTA
-BLUE = Fore.BLUE
+
+RESET = '\033[0m'
+GREEN = '\033[32m'
+RED = '\033[31m'
+MAGENTA = '\033[35m'
+BLUE = '\033[34m'
 
 def user_agent():
     global uagent
