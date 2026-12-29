@@ -17,10 +17,7 @@
 ## 📦 التثبيت
 
 1. تأكد من تثبيت Python 3 على جهازك.
-2. قم بتثبيت المكتبات المطلوبة:
-   ```bash
-   pip install colorama
-   ```
+2
 3. قم بتنزيل الكود من المستودع:
    ```bash
    git clone https://github.com/tuxmind/DDoS-Ripper.git
