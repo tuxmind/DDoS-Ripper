@@ -122,4 +122,4 @@ python3 DRipper.py 127.0.0.1 -p 8080 -t 20
 
 ---
 
-**تم التطوير بواسطة [tuxmind](https://github.com/tuxmind)**
+**تم التطوير بواسطة [ijoysoftware](https://github.com/ijoysoftware)**
